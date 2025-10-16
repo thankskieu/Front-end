@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog | WorldFurni Designer</title>
+  <link rel="stylesheet" href="./css/bootstrap.min.css">
+  <link rel="stylesheet" href="common.css">
+  <link rel="stylesheet" href="blog.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">WorldFurni</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#portfolio">Portfolio</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#contact">Contact</a></li>
+          <li class="nav-item"><a class="nav-link nav-blog active" href="blog.html">Blog</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="container my-5 pt-4">
+    <h2 class="section-title">Latest Articles</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card blog-card h-100 shadow-sm">
+          <img src="./img/blog1.jfif" class="card-img-top" alt="Minimalist Living Room">
+          <div class="card-body">
+            <h5 class="card-title">Minimalist Living Room Ideas</h5>
+            <p class="card-text">Tips to create a clutter-free, cozy living space with neutral tones and simple
+              furniture.</p>
+            <a href="#" class="btn btn-dark btn-hover">Read More</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card blog-card h-100 shadow-sm">
+          <img src="./img/blog2.jfif" class="card-img-top" alt="Color Trends">
+          <div class="card-body">
+            <h5 class="card-title">2025 Interior Color Trends</h5>
+            <p class="card-text">Discover the palette designers love this year to refresh your home style.</p>
+            <a href="#" class="btn btn-dark btn-hover">Read More</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card blog-card h-100 shadow-sm">
+          <img src="./img/blog3.jfif" class="card-img-top" alt="Small Kitchen Tips">
+          <div class="card-body">
+            <h5 class="card-title">Maximizing Small Kitchen Space</h5>
+            <p class="card-text">Smart storage solutions and layout tricks to make the most of every inch.</p>
+            <a href="#" class="btn btn-dark btn-hover">Read More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Post -->
+  <section id="blog" class="container my-5">
+    <h2 class="section-title">Tin Mới Nhất</h2>
+
+    <div class="card shadow-sm p-3 bg-light border-0">
+      <img id="blog-featured" src="./img/xuhuong.jpg" class="img-fluid rounded mb-3" alt="Xu hướng 2025">
+      <div class="card-body">
+        <h5 class="card-title fw-bold">Xu hướng thiết kế nội thất 2025</h5>
+        <p class="card-text">
+          Năm 2025, thiết kế nội thất hướng đến không gian mở, vật liệu tự nhiên và các tông màu ấm áp...
+        </p>
+        <a class="btn btn-warning" data-bs-toggle="collapse" href="#blog1">Đọc thêm</a>
+
+        <div class="collapse mt-3" id="blog1">
+          <p>
+            Xu hướng màu gỗ tự nhiên, ánh sáng tối giản,
+            nội thất đa năng cho căn hộ nhỏ, giải pháp tiết kiệm năng lượng
+            và các phong cách mới đang nổi bật.
+            Vật liệu tái chế và đồ thủ công được ưa chuộng nhằm giảm tác động môi trường, mang đến không gian vừa sang
+            trọng vừa bền vững.
+          </p>
+
+          <h6 class="fw-bold mt-3 text-warning">Vật liệu bền vững</h6>
+          <p>Tre, gỗ tái chế, đá tự nhiên đang được ưa chuộng vì tính thân thiện môi trường.</p>
+
+          <h6 class="fw-bold mt-3 text-warning">Màu sắc 2025</h6>
+          <ul>
+            <li>Tông be ấm và nâu đất</li>
+            <li>Xanh olive nhẹ nhàng</li>
+            <li>Đen nhấn mạnh các chi tiết</li>
+          </ul>
+
+          <div class="row g-3">
+            <div class="col-12 col-md-4">
+              <img src="./img/details.jfif" class="img-fluid rounded shadow w-100 object-fit-cover" alt="">
+            </div>
+            <div class="col-12 col-md-4">
+              <img src="./img/details2.webp" class="img-fluid rounded shadow w-100 object-fit-cover" alt="">
+            </div>
+            <div class="col-12 col-md-4">
+              <img src="./img/details3.jfif" class="img-fluid rounded shadow w-100 object-fit-cover" alt="">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center">
+    <div class="container">
+      <div class="social-links">
+        <div class="social-item"><a href="#"><i class="fab fa-facebook-f"></i></a><span>Facebook</span></div>
+        <div class="social-item"><a href="#"><i class="fab fa-instagram"></i></a><span>Instagram</span></div>
+        <div class="social-item"><a href="#"><i class="fab fa-pinterest-p"></i></a><span>Pinterest</span></div>
+      </div>
+      <p>© 2025 WorldFurni Designer Studio | All Rights Reserved</p>
+    </div>
+  </footer>
+  <script>
+  document.addEventListener("DOMContentLoaded", () => {
+  const links = document.querySelectorAll("#navbarNav .nav-link");
+
+  links.forEach(link => {
+    link.addEventListener("click", function () {
+      links.forEach(l => l.classList.remove("active"));
+      this.classList.add("active");
+    });
+  });
+});
+</script>
+  
+  <script src="./js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

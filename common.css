@@ -1,0 +1,91 @@
+/* ===== Chung ===== */
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    background: #fff;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+.section-title {
+    text-align: center;
+    margin: 3rem 0 2rem;
+    font-weight: bold;
+    font-size: 2rem;
+    position: relative;
+}
+.section-title::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: #ffc107;
+    margin: 0.5rem auto 0;
+    border-radius: 2px;
+}
+
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+.card:hover .card-img-top { transform: scale(1.05); }
+
+footer {
+    background: #222;
+    color: #ccc;
+    padding: 2rem 0;
+}
+footer a {
+    color: #ffc107;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+footer a:hover { color: #fff; }
+footer .social-links {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 1rem;
+    flex-wrap: wrap;
+}
+footer .social-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 0.9rem;
+}
+footer .social-item i {
+    font-size: 2rem;
+    color: #ffc107;
+    margin-bottom: 6px;
+    transition: color 0.3s;
+}
+footer .social-item:hover i { color: #fff; }
+
+@media (max-width:768px) {
+    .card-img-top { height: 180px; }
+}
+@media (max-width:576px) {
+    #blog-featured { height: 220px; }
+}
+@media (max-width: 576px) {
+    #designerCarousel .carousel-item img {
+        height: 60vh;   /* thấp hơn một chút */
+    }
+}
+.nav-blog:hover,
+.nav-blog.active {
+    background-color: #ffc107;  
+    color: #000             
+}
+.map-container {
+  overflow: hidden;
+  border-radius: 8px
+}
+.map-container iframe {
+  width: 100%;
+  height: 200px;
+  border: none
+}

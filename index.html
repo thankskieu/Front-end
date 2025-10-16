@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WorldFurni Designer</title>
+    <link rel="stylesheet" href="common.css">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg bg-light fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">WorldFurni</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link active" href="#carousel">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link nav-blog" href="blog.html">Blog</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- Hero Carousel -->
+    <section id="carousel" class="container-fluid p-0">
+        <div id="designerCarousel" class="carousel slide carousel-fade my-5" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="./img/b1.jpg" class="d-block w-100" alt="Living Room">
+                    <div class="carousel-caption d-none d-md-block">
+                        <a href="#portfolio" class="btn btn-warning btn-lg mt-3">Khám phá ngay</a>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="./img/b2.jpg" class="d-block w-100" alt="Office Design">
+                </div>
+                <div class="carousel-item">
+                    <img src="./img/b3.jpg" class="d-block w-100" alt="Decor Ideas">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#designerCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#designerCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#designerCarousel" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#designerCarousel" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#designerCarousel" data-bs-slide-to="2"></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="container my-5">
+        <h2 class="section-title">Giới thiệu</h2>
+        <div class="row align-items-center">
+            <div class="col-md-6" data-aos="fade-right">
+                <img src="./img/about1.jpg" class="img-fluid rounded shadow" alt="">
+            </div>
+            <div class="col-md-6" data-aos="fade-left">
+                <h3>Chúng tôi là ai</h3>
+                <p>
+                    Đội ngũ thiết kế của chúng tôi gồm những người trẻ đầy nhiệt huyết, sáng tạo. Họ luôn cập nhật những
+                    xu hướng mới nhất để mang đến những ý tưởng độc đáo và hiện đại. Mỗi thành viên đều sở hữu kỹ năng
+                    chuyên môn vững vàng và tinh thần hợp tác cao. Chúng tôi luôn lắng nghe nhu cầu của khách hàng để
+                    biến tầm nhìn của họ thành những kết quả ấn tượng. Với niềm đam mê và sự tỉ mỉ đến từng chi tiết,
+                    đội ngũ cam kết tạo ra những không gian thẩm mỹ, tiện nghi và khác biệt.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section id="portfolio" class="container my-5">
+        <h2 class="section-title text-center mb-4">Danh mục đầu tư của chúng tôi</h2>
+        <div class="row g-4">
+            <div class="col-md-4" data-aos="fade-up">
+                <div class="card h-100 shadow-sm">
+                    <img src="./img/dm1.jpg" class="card-img-top" alt="">
+                    <div class="card-body">
+                        <h5 class="card-title">Thiết kế phòng khách</h5>
+                        <p class="card-text">Phong cách hiện đại và ấm cúng cho không gian gia đình.</p>
+                        <a href="#" class="btn btn-outline-dark" data-bs-toggle="modal" data-bs-target="#portfolio1">Xem
+                            chi tiết</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                <div class="card h-100 shadow-sm">
+                    <img src="./img/dm2.jpg" class="card-img-top" alt="">
+                    <div class="card-body">
+                        <h5 class="card-title">Thiết kế phòng ngủ</h5>
+                        <p class="card-text">Thiết kế ấm áp và thư giãn cho không gian riêng tư của bạn.</p>
+                        <a href="#" class="btn btn-outline-dark" data-bs-toggle="modal" data-bs-target="#portfolio2">Xem
+                            chi tiết</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                <div class="card h-100 shadow-sm">
+                    <img src="./img/dm3.jpg" class="card-img-top" alt="">
+                    <div class="card-body">
+                        <h5 class="card-title">Thiết kế nhà bếp</h5>
+                        <p class="card-text">Bố cục thông minh và phong cách tối giản cho nhà bếp.</p>
+                        <a href="#" class="btn btn-outline-dark" data-bs-toggle="modal" data-bs-target="#portfolio3">Xem
+                            chi tiết</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MODALS -->
+
+    <div class="modal fade" id="portfolio1" tabindex="-1">
+        <div class="modal-dialog modal-sm">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Thiết kế phòng khách</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <img src="./img/dm1.jpg" class="img-fluid rounded mb-3" alt="">
+                    <p>Thiết kế phòng khách hiện đại với tông màu trung tính, mang lại cảm giác ấm cúng và thoải mái cho
+                        gia đình.</p>
+                    <button class="btn btn-warning mt-2" onclick="goToContact()">Đặt ngay</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="portfolio2" tabindex="-1">
+        <div class="modal-dialog modal-sm">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Thiết kế phòng ngủ</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <img src="./img/dm2.jpg" class="img-fluid rounded mb-3" alt="">
+                    <p>Phòng ngủ được thiết kế theo phong cách tối giản, nhẹ nhàng với ánh sáng ấm áp giúp bạn thư giãn
+                        tuyệt đối.</p>
+                    <button class="btn btn-warning mt-2" onclick="goToContact()">Đặt ngay</button>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="portfolio3" tabindex="-1">
+        <div class="modal-dialog modal-sm">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Thiết kế nhà bếp</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <img src="./img/dm3.jpg" class="img-fluid rounded mb-3" alt="">
+                    <p>Thiết kế bếp hiện đại với bố cục thông minh, tạo không gian tiện nghi và thoáng đãng cho mọi gia
+                        đình.</p>
+                    <button class="btn btn-warning mt-2" onclick="goToContact()">Đặt ngay</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Services -->
+    <section id="services" class="container my-5">
+        <h2 class="section-title">Dịch vụ khác của chúng tôi</h2>
+        <div class="row g-4">
+            <div class="col-md-4" data-aos="zoom-in">
+                <div class="card h-100 text-center shadow-sm p-3">
+                    <h5 class="card-title">Thiết kế nội thất gia đình</h5>
+                    <p class="card-text">Biến không gian sống của bạn thành ngôi nhà đầy phong cách.</p>
+                    <a href="#contact" class="btn btn-warning">Đặt ngay</a>
+                </div>
+            </div>
+            <div class="col-md-4" data-aos="zoom-in" data-aos-delay="100">
+                <div class="card h-100 text-center shadow-sm p-3">
+                    <h5 class="card-title">Thiết kế văn phòng</h5>
+                    <p class="card-text">Không gian văn phòng hiện đại, truyền cảm hứng và hiệu quả.</p>
+                    <a href="#contact" class="btn btn-warning">Đặt ngay</a>
+                </div>
+            </div>
+            <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
+                <div class="card h-100 text-center shadow-sm p-3">
+                    <h5 class="card-title">Tư vấn trang trí</h5>
+                    <p class="card-text">Tư vấn chuyên nghiệp về cách trang trí phù hợp với phong cách của bạn.</p>
+                    <a href="#contact" class="btn btn-warning">Đặt ngay</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="container my-5">
+        <h2 class="section-title">Contact Us</h2>
+        <div class="row">
+            <div class="col-md-6" data-aos="fade-right">
+                <h5>Our Showroom</h5>
+                <p>57 Vuon Lai Street, Phu Tho Hoa Ward, Ho Chi Minh City</p>
+                <p>Email: contact@worldfurni.com</p>
+                <p>Phone: 0123 456 789</p>
+                <p>Hotline: 0558 854 403</p>
+
+                <div class="map-container mt-3 shadow-sm rounded" data-aos="fade-up">
+                    <iframe
+                        src="https://www.google.com/maps?q=57+Vuon+Lai+Street,+Phu+Tho+Hoa,+Ho+Chi+Minh+City&output=embed"
+                        width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+
+            <div class="col-md-6" data-aos="fade-left">
+                <form>
+                    <div class="mb-3">
+                        <label class="form-label">Full Name</label>
+                        <input type="text" class="form-control" placeholder="Enter your name">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Email</label>
+                        <input type="email" class="form-control" placeholder="Enter your email">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Message</label>
+                        <textarea class="form-control" rows="4" placeholder="Your message..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-dark">Send</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-center">
+        <div class="container">
+            <div class="social-links mb-3">
+                <div class="social-item">
+                    <a href="https://facebook.com/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <span>Facebook</span>
+                </div>
+                <div class="social-item">
+                    <a href="https://instagram.com/" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <span>Instagram</span>
+                </div>
+                <div class="social-item">
+                    <a href="https://pinterest.com/" target="_blank"><i class="fab fa-pinterest-p"></i></a>
+                    <span>Pinterest</span>
+                </div>
+            </div>
+            <p>© 2025 WorldFurni Designer Studio | All Rights Reserved</p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+    <script src="./index.js"></script>
+
+
+
+</body>
+
+</html>
